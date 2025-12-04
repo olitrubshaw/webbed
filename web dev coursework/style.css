@@ -1,0 +1,311 @@
+/* Body and header styles */
+body {
+    margin: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: #00BF63;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background: #FFF;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Navigation bar & links */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 2rem;
+}
+
+.nav-top {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo img {
+    display: block;
+    height: 3rem;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    padding: 0.5rem 1rem;
+    background: #00BF63;
+    color: #FFF;
+    text-decoration: none;
+    border-radius: 0.375rem;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+nav ul li a:hover {
+    background: #00994F;
+}
+
+/* About us nav-link style */
+.about-us {
+    background: #9b4d4d !important;
+}
+
+.about-us:hover {
+    background: #803939 !important;
+}
+
+/* Hamburger menu button style */
+.hamburger {
+    display: none;
+    font-size: 2rem;
+    background: none;
+    border: 1px solid #000;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Footer style */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background: #FFF;
+}
+
+/* Button design for all buttons */
+.btn {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: #00BF63;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    transition: background 0.2s;
+}
+
+.btn:hover {
+    background-color: #00994F;
+}
+
+/* Section 1, Banner section */
+.banner {
+    background-image: url('/images/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.banner-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.banner-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+}
+
+/* Custom banner button padding */
+.banner-content .btn {
+    padding: 0.7rem 1.5rem;
+}
+
+/* Section 2, Info section */
+.info-section {
+    padding: 3rem 2rem;
+    text-align: center;
+    background: #FFF;
+}
+
+.info-section h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.info-section p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* Section 3, Cards section */
+.eco-section {
+    padding: 2rem 2rem;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2%;
+    align-items: stretch;
+}
+
+.col {
+    flex: 1 1 30%;
+    max-width: 30%;
+    display: flex;
+}
+
+.card {
+    color: #fff;
+    padding: 3rem 1rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#climate-card {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/images/card1.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#land-card {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/images/card2.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+#water-card {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('/images/card3.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+/* Custom card button margin */
+.card .btn {
+    margin-top: 1rem;
+}
+
+/* Section 4, Newsletter section */
+.newsletter-section {
+    text-align: center;
+    padding: 3rem 2rem;
+    background: #FFF;
+    margin-bottom: 3rem;
+}
+
+.newsletter-section h2 {
+    font-size: 2rem;
+    color: #000;
+    margin: 0 0 2rem;
+}
+
+.newsletter-section p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0.5rem auto 1.5rem;
+    color: #333;
+}
+
+#climate-hero {
+    width: 200px;
+    max-width: 40vw;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 10px;
+}
+
+#climate-image {
+    width: 200px;
+    max-width: 40vw;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+    border-radius: 10px;
+}
+
+/* Media styles to accomodate mobile viewport */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0.5rem 1rem;
+    }
+
+    .nav-top {
+        justify-content: space-between;
+        width: 100%;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .hamburger:hover {
+        background: #00BF63;
+        border-color: #00994F;
+        color: #FFF;
+    }
+
+    nav ul {
+        max-height: 0;
+        overflow: hidden;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+        transition: max-height 0.4s ease, padding 0.4s ease;
+    }
+
+    nav ul.show {
+        max-height: 500px;
+        padding: 1rem 0;
+    }
+
+    nav ul li {
+        width: 90%;
+        display: flex;
+        justify-content: center;
+    }
+
+    nav ul li a {
+        width: 100%;
+        text-align: center;
+        padding: 0.75rem 1rem;
+        border-radius: 0.5rem;
+    }
+
+    .col {
+        flex: 1 1 90%;
+        max-width: 90%;
+        margin-bottom: 2rem;
+    }
+}

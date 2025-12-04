@@ -1,0 +1,50 @@
+{
+    "about": {
+        "title": "Meet The Team",
+        "members": [
+            {
+                "name": "David Sadler",
+                "role": "Project Manager",
+                "bio": "David is responsible for overseeing the project and ensuring timely delivery."
+            },
+            {
+                "name": "Oli Trubshaw",
+                "role": "Developer",
+                "bio": "Oli is a member of the development team, focusing on the climate action page and about us page."
+            },
+            {
+                "name": "Melek Tosuner",
+                "role": "Developer",
+                "bio": "Melek is a member of the development team, focusing on the Life on Land and Sitemap pages."
+            },
+            {
+                "name": "Jake Parker",
+                "role": "Developer",
+                "bio": "Jake is a member of the development team, focusing on the Life Below Water page"
+            }
+        ]
+    },
+
+    "climate": {
+        "title": "Climate Action",
+        "image": "images/climate-hero.png",
+        "sections": [
+            {
+                "heading": "Understanding Climate Change",
+                "content": "Climate change refers to significant changes in global temperatures and weather patterns over time. While climate change is a natural phenomenon, scientific evidence shows that human activities have been the primary driver of recent changes."
+            },
+            {
+                "heading": "Causes of Climate Change",
+                "content": "The main causes of climate change include the burning of fossil fuels, deforestation, and industrial processes. These activities release greenhouse gases such as carbon dioxide and methane into the atmosphere, trapping heat and leading to global warming."
+            },
+            {
+                "heading": "Impact of Climate Change",
+                "content": "Climate change has far-reaching impacts on ecosystems, weather patterns, and human societies. It leads to more frequent extreme weather events, rising sea levels, and disruptions to agriculture and water supplies."
+            },
+            {
+                "heading": "Taking Action",
+                "content": "To combat climate change, individuals can reduce their carbon footprint by using energy-efficient appliances, reducing waste, and supporting renewable energy sources. On a larger scale, governments and organizations must implement policies that promote sustainability and reduce greenhouse gas emissions."
+            }
+        ]
+    }
+}
